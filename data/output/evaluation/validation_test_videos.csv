@@ -1,0 +1,3 @@
+video,method,frames,jitter (mm/frame^2),bone length CV (%),max vertical pop (cm),foot below ground >1cm (%),skating L foot (cm/s),skating R foot (cm/s),min pelvis height (m),frames detected as airborne
+Chair_squats_for_beginners,Provided,1227,7.06,2.9,2.29,0.0,23.4,,0.56,
+Chair_squats_for_beginners,Refined (final),1227,2.34,0.0,1.3,0.0,9.48,,0.57,0.0

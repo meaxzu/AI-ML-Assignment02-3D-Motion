@@ -1,0 +1,10 @@
+data/raw_videos/
+*.mp4
+*.mov
+__pycache__/
+.DS_Store
+Library/
+Temp/
+Logs/
+obj/
+UserSettings/
